@@ -1,0 +1,638 @@
+{
+  "ABDULELAH MOHAMMAD BANOON Establishment": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "ALAWALEEN HAYAT HOTEL": {
+    "lat": 21.4208406,
+    "lng": 39.8221037,
+    "matched_name": "Jabal Omar Hyatt Regency Makkah",
+    "address": "Ibrahim Al Khalil Rd, Ash Shubaikah, Makkah 21955, Saudi Arabia"
+  },
+  "ANJUM HOTELS": {
+    "lat": 21.4248063,
+    "lng": 39.8197542,
+    "matched_name": "Anjum Hotel Makkah-فندق انجم مكة‏",
+    "address": "3601 حي, Jarwal، MAJA7418، 7418 شارع جبل الكعبة, Makkah 24231, Saudi Arabia"
+  },
+  "ARGWAN AL SAFWA": {
+    "lat": 21.419245,
+    "lng": 39.8267641,
+    "matched_name": "Al Ghufran Safwah Hotel Makkah",
+    "address": "Ajyad St، Safwa Towers, Makkah Saudi Arabia"
+  },
+  "Abdul Malik Hotel": {
+    "lat": 21.4206318,
+    "lng": 39.831042,
+    "matched_name": "Malak Adjyad Hotel",
+    "address": "4785 King Abdul Aziz - 38 Rd, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "Abdul Rahman Al Qurashi Hotel": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Abd alrahman al qurashi",
+    "address": "3950 elam street, Haratal Bab And Ash Shamiyyah, Makkah 24231, Saudi Arabia"
+  },
+  "Abrag Almarzam Hotel": {
+    "lat": 24.4859738,
+    "lng": 39.6334588,
+    "matched_name": "Al Marzam Towers Hotel",
+    "address": "حي، DMAA7922، 7922 Airport Rd, Bani Harithah, Madinah 42312, Saudi Arabia"
+  },
+  "Aknan Al Safa Hotel Company": {
+    "lat": 21.371307,
+    "lng": 39.8764113,
+    "matched_name": "فندق أكنان الصفا الفندقية",
+    "address": "حي, An Naseem، ممشى, Makkah 21995, Saudi Arabia"
+  },
+  "Al Aqeeq Al Rawda Hotel": {
+    "lat": 24.4681875,
+    "lng": 39.6044375,
+    "matched_name": "Nozul Al Rawda Hotel فندق نزل الروضة",
+    "address": "شارع سعيد بن القرشي، سلمان الفارسي, Madinah 42311, Saudi Arabia"
+  },
+  "Al Dana Diamond Hotel Company": {
+    "lat": 21.428893,
+    "lng": 39.8565804,
+    "matched_name": "M Hotel Al Dana Makkah - فندق إم الدانة مكة",
+    "address": "6724 Prince Majed Ibn Abd Al Aziz, Ar Rawdah, Makkah 24236, Saudi Arabia"
+  },
+  "Al Mozn Al Motaliqah Hotel": {
+    "lat": 21.4013944,
+    "lng": 39.8708158,
+    "matched_name": "Al mozn al motalqa hotel",
+    "address": "6721, 3975, Al Jamiah, Makkah 24243, Saudi Arabia"
+  },
+  "Al Safwa Orchid Golden Hotel Company": {
+    "lat": 21.4196875,
+    "lng": 39.8265625,
+    "matched_name": "Al Safwah Royale Orchid",
+    "address": "4289, Al Hajlah, Makkah 24231, Saudi Arabia"
+  },
+  "Al Safwa Royal Orchid Hotel": {
+    "lat": 21.4196875,
+    "lng": 39.8265625,
+    "matched_name": "Al Safwah Royale Orchid",
+    "address": "4289, Al Hajlah, Makkah 24231, Saudi Arabia"
+  },
+  "Al-Mihrab Hotel, Taiba": {
+    "lat": 24.4640803,
+    "lng": 39.6080907,
+    "matched_name": "Mehrab taiba",
+    "address": "FJ75+J6P, Bani Khidrah, Madinah 42311, Saudi Arabia"
+  },
+  "Al-Wefaq International Contracting Company": {
+    "lat": 25.386401,
+    "lng": 51.527149,
+    "matched_name": "Al Wefaq Engineering & Contracting Co. W.L.L",
+    "address": "Manarat Lusail Tower 10th Floor, Office number 1001 & 1003 Lusail Lusail City, Qatar"
+  },
+  "AlDiyafa AlKubra Establishment Hotel": {
+    "lat": 21.41654,
+    "lng": 39.8230532,
+    "matched_name": "Diyafat Mubarak Hotel",
+    "address": "Ibrahim Al Khalil Rd, Al Hajlah, Makkah 24231, Saudi Arabia"
+  },
+  "Alesayi Hospitalty ( Mercure Makkah Aziziyah)": {
+    "lat": 21.4001352,
+    "lng": 39.864794,
+    "matched_name": "Mercure Makkah Aziziah",
+    "address": "6541 Koulliat Al Banat, Al Jamiah, Makkah 24243, Saudi Arabia"
+  },
+  "Aljoudhotel": {
+    "lat": 21.3839604,
+    "lng": 39.8264291,
+    "matched_name": "Al Joud Hotel, Makkah Al Mukarramah",
+    "address": "Kuday District, 4455, Makkah 21955, Saudi Arabia"
+  },
+  "Altamor Company": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "Amar Sixth Hotel": {
+    "lat": 21.4093584,
+    "lng": 39.8293463,
+    "matched_name": "Emaar Elite Hotel",
+    "address": "CR6H+PXH, 6309 Ajyad St, Province، Makkah 24231, Saudi Arabia"
+  },
+  "Ashraqt Hotel": {
+    "lat": 21.4187147,
+    "lng": 39.8647244,
+    "matched_name": "Hostra Hotel Nusk Shaaer",
+    "address": "Sidqi St, Alaziziyyah, Makkah 24243, Saudi Arabia"
+  },
+  "Askant  Alsafwh Real Estate Services  company": {
+    "lat": 21.4186188,
+    "lng": 39.8570664,
+    "matched_name": "شركة أسكنت الصفوة",
+    "address": "داخل فندق أسكنت العزيزية الدور الثاني، شارع مسجد الشيخ ابن باز, Alaziziyyah, Makkah 24243, Saudi Arabia"
+  },
+  "Ayan Al-Maabda Hotel": {
+    "lat": 21.4420629,
+    "lng": 39.8368084,
+    "matched_name": "Aayan Al-Maabada Hotel",
+    "address": "2147 حي, Ray'zakhir، MBFB6410، 6410 شارع 346 الخنساء, Makkah 24238, Saudi Arabia"
+  },
+  "BATOUL AJYAD": {
+    "lat": 21.4073181,
+    "lng": 39.8294611,
+    "matched_name": "Batoul Ajyad Hotel",
+    "address": "نفق ريع بخش، 1200 شارع أجياد, Makkah 24233, Saudi Arabia"
+  },
+  "Company PRADAIS LAND ALFANDAQUI ALALAMIYYA Ltd": {
+    "lat": 21.4522129,
+    "lng": 39.8087212,
+    "matched_name": "Paradise Land Hotel",
+    "address": "4784، 7453 طريق المدينة المنورة MBSA7453, Makkah 24222, Saudi Arabia"
+  },
+  "Company ZOHRA ALMADAIN Hotel": {
+    "lat": 21.4331112,
+    "lng": 39.9664113,
+    "matched_name": "Azzahra hotel",
+    "address": "Al Khadra, Makkah 65912, Saudi Arabia"
+  },
+  "Courtyard By Marriott Makkah": {
+    "lat": 21.4041529,
+    "lng": 39.8304166,
+    "matched_name": "Courtyard by Marriott Makkah",
+    "address": "Ajyad St, Al Rawabi District, Makkah 24234, Saudi Arabia"
+  },
+  "Dafla Hotel for Hospatality and Tourism": {
+    "lat": 21.4000017,
+    "lng": 39.8099001,
+    "matched_name": "فندق دفلىٰ",
+    "address": "6592 Al Mansur, 5100، Makkah 24232, Saudi Arabia"
+  },
+  "Dar Al Tawhid Intercontinental Hotel": {
+    "lat": 21.4210048,
+    "lng": 39.8227473,
+    "matched_name": "InterContinental Dar al Tawhid Makkah",
+    "address": "Ibrahim Al Khalil Rd, Al Haram, Makkah 21955, Saudi Arabia"
+  },
+  "Durrat Al Mahbas Hotel for tourist accommodation": {
+    "lat": 21.4349145,
+    "lng": 39.8549904,
+    "matched_name": "فندق درة المحبس",
+    "address": "طريق الأمير ماجد, Al Maabdah, Makkah 21955, Saudi Arabia"
+  },
+  "Elaf Hotel Company Elaf Taiba Hotel": {
+    "lat": 24.4711913,
+    "lng": 39.6070442,
+    "matched_name": "New ELAF Taiba Hotel I فندق إيلاف طيبة الجديد",
+    "address": "New ELAF Taiba Hotel I فندق إيلاف طيبة الجديد, Bada'ah, Madinah 42311, Saudi Arabia"
+  },
+  "Establishment For General Contracting": {
+    "lat": 21.3709749,
+    "lng": 39.8358307,
+    "matched_name": ": Al-Ainshaat Al-Hora General Contracting",
+    "address": "9RCP+98P, Batha Quraish, Makkah 24352, Saudi Arabia"
+  },
+  "Four Points by Sheraton Hotel": {
+    "lat": 21.3803482,
+    "lng": 39.8740213,
+    "matched_name": "Four Points by Sheraton",
+    "address": "District At Al Rajhi Mosque, Third Ring Rd, An Naseem, Makkah 21955, Saudi Arabia"
+  },
+  "Gena al beat Hotel": {
+    "lat": 21.4233961,
+    "lng": 39.8070084,
+    "matched_name": "Selat Al Bait Hotel",
+    "address": "7358 Umm Al Qura Rd, 7358, At Taysir, 2302, Makkah 24231, Saudi Arabia"
+  },
+  "Golden City Hotel": {
+    "lat": 21.4138065,
+    "lng": 39.8222496,
+    "matched_name": "Al Olayan Golden Hotel فندق العليان الذهبي",
+    "address": "Al Hajlah, Makkah 24231, Saudi Arabia"
+  },
+  "HDN hotels": {
+    "lat": 21.3851929,
+    "lng": 39.8326311,
+    "matched_name": "فندق هدن - شركة هدن الفندقية",
+    "address": "فندق هدن, Kuday, Makkah 24234, Saudi Arabia"
+  },
+  "HOTEL NOZOL ALNASSIM": {
+    "lat": 21.3613502,
+    "lng": 39.8785024,
+    "matched_name": "Nuzul Al-Naseem Hotel",
+    "address": "6421, 3879, An Naseem, 3879, Makkah 24245, Saudi Arabia"
+  },
+  "Hilton Jabal Omar Hilton": {
+    "lat": 21.4228824,
+    "lng": 39.8193178,
+    "matched_name": "Hilton Hotel & Convention Jabal Omar Makkah",
+    "address": "Ibrahim Al Khalil Rd, Jabal Omar, Makkah 21955, Saudi Arabia"
+  },
+  "Hotel DORRA ALJAWHARA for hospitality tourism": {
+    "lat": 21.4223127,
+    "lng": 39.8509578,
+    "matched_name": "Al Jawhara Tower Hotel",
+    "address": "أنفاق أجياد محبس الجن، شارع الرحمة, Makkah 24236, Saudi Arabia"
+  },
+  "Hotel For Tourist Accommodatino": {
+    "lat": 21.4191561,
+    "lng": 39.8236886,
+    "matched_name": "Makkah Towers",
+    "address": "21955 شارع إبراهيم الخليل, Al Haram, Makkah 21955, Saudi Arabia"
+  },
+  "Hotel MSAKEN AL-HAJJAZ AL-DHAHBIA": {
+    "lat": 21.4166561,
+    "lng": 39.8283141,
+    "matched_name": "Maysan Al Mashaer Hotel",
+    "address": "شارع, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "Hotel MSAKEN AL-JOUD": {
+    "lat": 21.3839604,
+    "lng": 39.8264291,
+    "matched_name": "Al Joud Hotel, Makkah Al Mukarramah",
+    "address": "Kuday District, 4455, Makkah 21955, Saudi Arabia"
+  },
+  "Hotel for hospitality tourism": {
+    "lat": 21.4189375,
+    "lng": 39.8233125,
+    "matched_name": "Makkah Hotel",
+    "address": "CR9F+H8C, Al Haram, Makkah 24231, Saudi Arabia"
+  },
+  "Istiqbaal Tawdi Company For transportation": {
+    "lat": 33.817063,
+    "lng": -117.968987,
+    "matched_name": "TAWDI",
+    "address": "2424 W Ball Rd # N, Anaheim, CA 92804"
+  },
+  "JAWHRAT MANAR HOTEL": {
+    "lat": 21.4342123,
+    "lng": 39.8271618,
+    "matched_name": "JAWHRAT MANAR HOTEL",
+    "address": "4373, 8542, Makkah 24231, Saudi Arabia"
+  },
+  "JEWEL ALADEEL": {
+    "lat": 21.4015405,
+    "lng": 39.8207047,
+    "matched_name": "Jewel unification Hotel",
+    "address": "3116 Al Hejrah, Misfalah, 7932، Makkah 24233, Saudi Arabia"
+  },
+  "Jabal Omar Hilton Suite": {
+    "lat": 21.4211835,
+    "lng": 39.8216839,
+    "matched_name": "Hilton Suites Jabal Omar Makkah",
+    "address": "Ibrahim Al Khalil Rd، Jabal Omar, Makkah 21955, Saudi Arabia"
+  },
+  "Jabal Omar Hyatt Regency": {
+    "lat": 21.4208406,
+    "lng": 39.8221037,
+    "matched_name": "Jabal Omar Hyatt Regency Makkah",
+    "address": "Ibrahim Al Khalil Rd, Ash Shubaikah, Makkah 21955, Saudi Arabia"
+  },
+  "Jabal Omar Jumeirah hotel": {
+    "lat": 21.4186785,
+    "lng": 39.8224139,
+    "matched_name": "Jumeirah Jabal Omar Makkah",
+    "address": "Jabal Omar، Al Shubaikah, Ibrahim Al-Khalil Road, Makkah 24231, Saudi Arabia"
+  },
+  "Jabal Omar Marriott Hotel": {
+    "lat": 21.4232245,
+    "lng": 39.8190541,
+    "matched_name": "Jabal Omar Marriott Hotel, Makkah",
+    "address": "Umm Al Qura, Ash Shubaikah, Makkah 21955, Saudi Arabia"
+  },
+  "Jabal Omar conrad": {
+    "lat": 21.4193856,
+    "lng": 39.8223985,
+    "matched_name": "Conrad Jabal Omar Makkah",
+    "address": "Jabal Omar, Ibrahim Al Khalil, Makkah 21955, Saudi Arabia"
+  },
+  "Jawharat Al Rasheed Hotel": {
+    "lat": 24.4660402,
+    "lng": 39.6049226,
+    "matched_name": "Jawharat Al Rasheed Hotel",
+    "address": "Jawharat Al Rasheed Hotel، 2292 طريق السلام المدينة المنورة 42311 6516, Madinah 41311 6516, Madinah 41311, Saudi Arabia"
+  },
+  "Jawharat Makkah For Hotels Services": {
+    "lat": 21.4223127,
+    "lng": 39.8509578,
+    "matched_name": "Al Jawhara Tower Hotel",
+    "address": "أنفاق أجياد محبس الجن، شارع الرحمة, Makkah 24236, Saudi Arabia"
+  },
+  "Jayden Masar Company": {
+    "lat": 21.4105076,
+    "lng": 39.7897822,
+    "matched_name": "JAYDEN MASAR HOTEL",
+    "address": "almeer naser bin masood St, Makkah 24211, Saudi Arabia"
+  },
+  "KHALID ABDULHAFIZ A FEDA Hostel Tour Accommodation": {
+    "lat": 21.4218136,
+    "lng": 39.8590983,
+    "matched_name": "Al Khalid Tours - Aziziah Hotel",
+    "address": "Alaziziyyah, 8951, 2743, Makkah 24243, Saudi Arabia"
+  },
+  "Le MeridienTowers Makkah": {
+    "lat": 21.4027954,
+    "lng": 39.8265432,
+    "matched_name": "Le Méridien Towers Makkah",
+    "address": "Kudai Road, Misfalah, Makkah 21955, Saudi Arabia"
+  },
+  "M Hotel Makkah by Millennium": {
+    "lat": 21.4006602,
+    "lng": 39.8143823,
+    "matched_name": "M Hotel Makkah by Millennium",
+    "address": "Building, 2771 Ibrahim Al Khalil, St, Makkah 24233, Saudi Arabia"
+  },
+  "MADEN HOTEL": {
+    "lat": 24.4728205,
+    "lng": 39.6107152,
+    "matched_name": "Maden Hotel | فندق مادن",
+    "address": "King Fahd Rd, Bada'ah, Madinah 41441, Saudi Arabia"
+  },
+  "MANAR AL HUDA": {
+    "lat": 21.5914399,
+    "lng": 39.1483161,
+    "matched_name": "Manar Al Huda",
+    "address": "As Salamah, Jeddah 23437, Saudi Arabia"
+  },
+  "MANSOUR WASLALLAH AL THOBAITI Establishment": {
+    "lat": 21.4194502,
+    "lng": 39.8081161,
+    "matched_name": "Al Mansur",
+    "address": "Makkah 24231, Saudi Arabia"
+  },
+  "MEEZAB ALNUKHBA HOTEL": {
+    "lat": 21.365833,
+    "lng": 39.827806,
+    "matched_name": "Meezab Hotel Al Nukhba",
+    "address": "MDQA2581، 9090 شارع عتاب ابن أسيد, Batha Quraish، 2581, Makkah 24361, Saudi Arabia"
+  },
+  "MEEZAB ALRAWDAH HOTEL": {
+    "lat": 21.4039697,
+    "lng": 39.8622529,
+    "matched_name": "Meezab Alkhair Hotel",
+    "address": "حي، طريق الامير سلطان بن عبدالعزيز, Al Jamiah, Makkah 24235, Saudi Arabia"
+  },
+  "Makkah Clock Royal Tower, A Fairmont Hotel": {
+    "lat": 21.4180499,
+    "lng": 39.825567,
+    "matched_name": "Makkah Clock Royal Tower - A Fairmont Hotel",
+    "address": "King Abdul Aziz - 38 Rd, Endowment, Ajyad Street, Makkah 24231, Saudi Arabia"
+  },
+  "Manazel AlZaereen": {
+    "lat": 21.3748627,
+    "lng": 39.835612,
+    "matched_name": "manazel elzaereen hotel",
+    "address": "MEHA8105، 8105 شارع ذات النطاقين، 2926، حي الهجرة، 24241،, Saudi Arabia"
+  },
+  "Manazel Alhassan Hotel": {
+    "lat": 24.4695596,
+    "lng": 39.604239,
+    "matched_name": "MANAZEL ALHASAN HOTEL",
+    "address": "DMAD6737، 2208 المثنى ابن حارثه، 6737, Madinah 42311, Saudi Arabia"
+  },
+  "Millennium Copthorne Makkah Al Naseem": {
+    "lat": 21.3808885,
+    "lng": 39.8720317,
+    "matched_name": "Millennium Makkah Al Naseem Hotel",
+    "address": "Third Ring Rd, AL Naseem District, Makkah 21514, Saudi Arabia"
+  },
+  "NUR ALNASSEM Hotel": {
+    "lat": 21.3753063,
+    "lng": 39.8771267,
+    "matched_name": "فندق نور النسيم",
+    "address": "حي النسيم، MENA7969، 7969 ضحاك بن عبد عمرو النجاري، 3735, Makkah 24245, Saudi Arabia"
+  },
+  "Novotel Thakher Hotel": {
+    "lat": 21.4451432,
+    "lng": 39.8346235,
+    "matched_name": "Novotel Thakher Makkah Hotel",
+    "address": "Dist, Al Andalus, Makkah 24237, Saudi Arabia"
+  },
+  "ORVANA Zakher Hotel": {
+    "lat": 21.449408,
+    "lng": 39.838954,
+    "matched_name": "Orvana Thakher Hotel",
+    "address": "CRXQ+QH8 Rea Dhakher, Ray'zakhir, Makkah 24238, Saudi Arabia"
+  },
+  "PROVINCE ALSHAM HOTEL": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "Park inn By Radisson Makkah Aziziyah": {
+    "lat": 21.4014338,
+    "lng": 39.879264,
+    "matched_name": "Park Inn by Radisson Makkah Aziziyah",
+    "address": "District, Aziziyah, 2516 Al Masjid Al Haram Road AlMursalat, Makkah 24247, Saudi Arabia"
+  },
+  "Parkinn": {
+    "lat": 21.4014338,
+    "lng": 39.879264,
+    "matched_name": "Park Inn by Radisson Makkah Aziziyah",
+    "address": "District, Aziziyah, 2516 Al Masjid Al Haram Road AlMursalat, Makkah 24247, Saudi Arabia"
+  },
+  "Qasr alShawq Hotel Hotel": {
+    "lat": 21.40262,
+    "lng": 39.8099624,
+    "matched_name": "Qasr Alsharq Tower Hotel",
+    "address": "7897 Al Mansur, 2230, Jarham, Makkah 24233, Saudi Arabia"
+  },
+  "RAWHANYA HOTEL": {
+    "lat": 21.4565205,
+    "lng": 39.8457029,
+    "matched_name": "Al Rawhanya Hotel فندق الروحانية",
+    "address": "7995 Al Hajj, 3065, Jabal An Nur, Makkah 24238, Saudi Arabia"
+  },
+  "REEF GLOBAL HOTEL . branch of REEF GLOBAL CO . itd": {
+    "lat": 21.4447727,
+    "lng": 39.8608659,
+    "matched_name": "Reef Global Hotel",
+    "address": "Al Sail Road، King Faisal Road, Makkah 21955, Saudi Arabia"
+  },
+  "ROTANA JABAL OMAR Company": {
+    "lat": 21.4203952,
+    "lng": 39.8214188,
+    "matched_name": "Rotana Jabal Omar Makkah",
+    "address": "CRCC+5JV, Ash Shubaikah, Makkah 24231, Saudi Arabia"
+  },
+  "Roots hotel": {
+    "lat": 21.3701197,
+    "lng": 39.8373729,
+    "matched_name": "ROOTS HOTEL فندق روتس مكة",
+    "address": "شارع ثوبان النبوي, Batha Quraish, Makkah 24352, Saudi Arabia"
+  },
+  "Royal Majestic Hotel Company": {
+    "lat": 21.4159563,
+    "lng": 39.8280003,
+    "matched_name": "Royal Majestic Hotel Makkah",
+    "address": "CR7H+GR4, 4496 Ajyad St, Ajyad, 6603, Makkah 24231, Saudi Arabia"
+  },
+  "SEDAIR KARAH HOTEL": {
+    "lat": 21.3836007,
+    "lng": 39.8324595,
+    "matched_name": "فندق سدير كرم",
+    "address": "2571 Third Ring Rd, Al Hijrah, Makkah 24241, Saudi Arabia"
+  },
+  "Saja Hotel Company": {
+    "lat": 21.4035813,
+    "lng": 39.8261687,
+    "matched_name": "Saja by Warwick, Makkah",
+    "address": "Misfalah, MCIE7996, 3909, Makkah 24233, Saudi Arabia"
+  },
+  "Shaza Regency Plaza Hotel": {
+    "lat": 24.4737766,
+    "lng": 39.6101429,
+    "matched_name": "Shaza Regency Plaza Hotel",
+    "address": "King Faisal Rd, Bada'ah, Madinah 42311, Saudi Arabia"
+  },
+  "Sheraton Makkah Jabal Al Kaaba Hotel": {
+    "lat": 21.425969,
+    "lng": 39.819486,
+    "matched_name": "Sheraton Makkah Jabal Al Kaaba Hotel",
+    "address": "Jabal Al Kaaba, Makkah 24231, Saudi Arabia"
+  },
+  "Sky Alaziziyya Hotel": {
+    "lat": 21.4163086,
+    "lng": 39.860443,
+    "matched_name": "Makkah al Aziziah",
+    "address": "2900 Masjid Ash Shaikh Bin Baz, Al Aziziyah District, 8324, Makkah 24243, Saudi Arabia"
+  },
+  "Thabir alakhdar Hostel": {
+    "lat": 21.4336062,
+    "lng": 39.8320615,
+    "matched_name": "Badr al hadith hotel Ghazza",
+    "address": "2330 7280 شارع 1 الملاوي الجنوبية, As Sulaymaniyyah, Makkah 24236, Saudi Arabia"
+  },
+  "Time Roba Company": {
+    "lat": 21.4708984,
+    "lng": 39.8434205,
+    "matched_name": "TIME Ruba Hotel & Suites",
+    "address": "Street, 7587 Al Hajj, Wadi Jalil, Makkah 24224, Saudi Arabia"
+  },
+  "Turan hotel al mumayaz": {
+    "lat": 21.4196355,
+    "lng": 39.8237376,
+    "matched_name": "Zamzam Pullman Makkah",
+    "address": "Abraj Al Bait Complex, King Abdul Aziz - 38 Rd, Endowment, Makkah 21955, Saudi Arabia"
+  },
+  "Wirgan Al Aziziyah Hotel for Hotel Services": {
+    "lat": 21.4010098,
+    "lng": 39.8725462,
+    "matched_name": "DoubleTree by Hilton Makkah Aziziyah",
+    "address": "8113 King Khalid Rd, Al Jamiah, Makkah 24242, Saudi Arabia"
+  },
+  "Wirgan Alnoor Hotel for hotel services": {
+    "lat": 21.4421504,
+    "lng": 39.852015,
+    "matched_name": "Wirgan Al Noor, Tapestry Collection by Hilton",
+    "address": "3697 Al Khansa، 6410 Al Khansa 2 St, Makkah 24238, Saudi Arabia"
+  },
+  "Zahra Al Saad Khamsa Hotel Hotel Establishment": {
+    "lat": 21.4013501,
+    "lng": 39.8136983,
+    "matched_name": "Zahrat Al Saad Mawaddah",
+    "address": "CR27+GFW, Ibrahim Al Khalil, Jarham, Makkah 24233, Saudi Arabia"
+  },
+  "Zahra Al Saad Sitta Hotel Hotel": {
+    "lat": 21.4013501,
+    "lng": 39.8136983,
+    "matched_name": "Zahrat Al Saad Mawaddah",
+    "address": "CR27+GFW, Ibrahim Al Khalil, Jarham, Makkah 24233, Saudi Arabia"
+  },
+  "Zowar international Hotel": {
+    "lat": 24.4733476,
+    "lng": 39.6086315,
+    "matched_name": "Zowar International Hotel",
+    "address": "Abdul Rahman Ibn Ouf Street, Al Haram، بضاعة،, Madinah 42311, Saudi Arabia"
+  },
+  "aamar alnazhah almutamayyiz Hotel": {
+    "lat": 21.4170802,
+    "lng": 39.8286567,
+    "matched_name": "Makarem Ajyad Makkah Hotel",
+    "address": "Dist, 6699 Hamzah Bin Abdulmuttaleb, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "afaaq almeouaya Hotel for Tourism Hospitality": {
+    "lat": 21.4309564,
+    "lng": 39.8519724,
+    "matched_name": "OYO 616 Afaq Al Mashaer",
+    "address": "6994 Al Masjid Al Haram Rd, 4408, Ar Rawdah, Makkah 24236, Saudi Arabia"
+  },
+  "alaun waliaanah alkhayri Establishment": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "aldyafah alasryah": {
+    "lat": 21.4376816,
+    "lng": 39.7977676,
+    "matched_name": "Al Diyafah",
+    "address": "Makkah 24221, Saudi Arabia"
+  },
+  "emaar altaqwa hotel": {
+    "lat": 21.4337493,
+    "lng": 39.8607136,
+    "matched_name": "Emaar Al Taqwa",
+    "address": "حي العدل, MFAB2625، 2625 سعيد بن بيشان، 7636, Makkah 24244, Saudi Arabia"
+  },
+  "mabna aldar albayda Establishment": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "makhayyam rafadah Company Ltd": {
+    "lat": 24.4358574,
+    "lng": 39.6540951,
+    "matched_name": "شركة الرفادة لخدمات الحجاج",
+    "address": "حفص بن ابي منصور, Mahzur, Madinah 42319, Saudi Arabia"
+  },
+  "multazam albait": {
+    "lat": 21.4200634,
+    "lng": 39.8282051,
+    "matched_name": "Al Multazam Hotel",
+    "address": "4491 King Abdul Aziz - 38 Rd, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "multazam aldyafah": {
+    "lat": 21.4200634,
+    "lng": 39.8282051,
+    "matched_name": "Al Multazam Hotel",
+    "address": "4491 King Abdul Aziz - 38 Rd, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "multazam alnaseem": {
+    "lat": 21.4200634,
+    "lng": 39.8282051,
+    "matched_name": "Al Multazam Hotel",
+    "address": "4491 King Abdul Aziz - 38 Rd, Ajyad, Makkah 24231, Saudi Arabia"
+  },
+  "nada aljazeera Company For Cars": {
+    "lat": 21.4641963,
+    "lng": 39.9004474,
+    "matched_name": "ندى الجزيرة للسيارات",
+    "address": "7141 طريق السيل, Al Khadra, Makkah 24263, Saudi Arabia"
+  },
+  "nusuk hotel campany": {
+    "lat": 21.4064511,
+    "lng": 39.8318785,
+    "matched_name": "Nusuk Kudai Hotel (ANDIJON)",
+    "address": "2657، 8473, Ar Rawabi، 2657، 8473, Makkah 24234, Saudi Arabia"
+  },
+  "qwa thbayr Company For projects": {
+    "lat": 21.4240968,
+    "lng": 39.8173364,
+    "matched_name": "Makkah",
+    "address": "Saudi Arabia"
+  },
+  "rayhanat almakan Company": {
+    "lat": 21.4398434,
+    "lng": 39.843596,
+    "matched_name": "Rayhana Al Makan Hotel",
+    "address": "MBMA3535، 7969 Al Masjid Al Haram Rd, Al Maabdah, 3535, Makkah 24236, Saudi Arabia"
+  },
+  "soha Tourist Accommodation Company": {
+    "lat": 21.4189375,
+    "lng": 39.8233125,
+    "matched_name": "Makkah Hotel",
+    "address": "CR9F+H8C, Al Haram, Makkah 24231, Saudi Arabia"
+  }
+}

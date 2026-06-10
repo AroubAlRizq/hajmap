@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hajj 1447 — Gulf Pilgrim Housing</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel-edge:#222b36;
+    --ink:#e6edf3; --muted:#7d8590; --line:#30363d;
+    --t1:#3fb6e6; --t2:#f2c14e; --t3:#f0506e; --ring:#9aa7ff;
+  }
+  html,body{margin:0;height:100%;background:var(--bg);
+    font-family:"Inter",-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--ink)}
+  #map{position:absolute;inset:0;background:var(--bg)}
+  .leaflet-container{background:var(--bg)}
+
+  .panel{
+    position:absolute;top:14px;right:14px;z-index:1000;width:268px;
+    background:var(--panel);border:1px solid var(--panel-edge);border-radius:12px;
+    box-shadow:0 8px 30px rgba(0,0,0,.5);overflow:hidden
+  }
+  .panel-h{padding:14px 16px 10px}
+  .panel-h h1{margin:0;font-size:14px;font-weight:600;letter-spacing:.2px}
+  .panel-h .sub{margin-top:3px;font-size:11px;color:var(--muted)}
+  .sec{border-top:1px solid var(--line);padding:12px 16px}
+  .sec-label{font-size:10px;text-transform:uppercase;letter-spacing:.10em;
+    color:var(--muted);margin-bottom:9px}
+
+  .row{display:flex;align-items:center;gap:9px;margin:7px 0;cursor:pointer;font-size:12.5px}
+  .row input{accent-color:var(--ink);width:14px;height:14px;cursor:pointer}
+  .dot{width:11px;height:11px;border-radius:50%;flex:none}
+  .row .meta{margin-left:auto;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .country-scroll{max-height:168px;overflow-y:auto;margin:-2px -4px 0;padding:0 4px}
+  .country-scroll::-webkit-scrollbar{width:7px}
+  .country-scroll::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}
+
+  .btns{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .btn{appearance:none;border:1px solid var(--line);background:#1b222c;color:var(--ink);
+    font-size:11.5px;padding:7px 8px;border-radius:8px;cursor:pointer;text-align:left;
+    transition:border-color .15s,background .15s;line-height:1.2}
+  .btn:hover{border-color:#3d4856;background:#212a35}
+  .btn.on{border-color:var(--ring);background:#222a44;box-shadow:inset 0 0 0 1px var(--ring)}
+  .btn .k{display:block;font-size:9.5px;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:.06em}
+
+  .insight{position:absolute;left:14px;bottom:14px;z-index:1000;max-width:300px;
+    background:var(--panel);border:1px solid var(--panel-edge);border-radius:12px;
+    padding:0;box-shadow:0 8px 30px rgba(0,0,0,.5);display:none}
+  .insight.show{display:block}
+  .insight-h{padding:11px 14px 8px;font-size:12px;font-weight:600;border-bottom:1px solid var(--line)}
+  .insight-b{padding:10px 14px 13px;font-size:11.5px;color:var(--muted);line-height:1.5;
+    max-height:200px;overflow-y:auto}
+  .bar{height:6px;border-radius:3px;background:var(--t3);margin:3px 0 8px}
+  .rank{display:flex;justify-content:space-between;gap:10px;color:var(--ink);font-size:11.5px;margin:2px 0}
+  .rank b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:500}
+
+  .leaflet-popup-content-wrapper{background:#1b222c;color:var(--ink);border-radius:9px}
+  .leaflet-popup-tip{background:#1b222c}
+  .leaflet-popup-content{font-size:12px;line-height:1.55;margin:11px 13px}
+  .leaflet-popup-content b{color:#fff}
+  .leaflet-bar a{background:#1b222c;color:var(--ink);border-color:var(--line)}
+  .leaflet-bar a:hover{background:#262f3b}
+  .haram-mark{filter:drop-shadow(0 0 6px rgba(154,167,255,.8))}
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div class="panel">
+  <div class="panel-h">
+    <h1>Gulf Pilgrim Housing</h1>
+    <div class="sub">Hajj 1447 · SAR per pilgrim / night</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Price tiers</div>
+    <div id="tier-controls"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Countries</div>
+    <div class="row" style="margin-top:0">
+      <input type="checkbox" id="country-master">
+      <span style="font-weight:600">Show by country</span>
+      <span class="meta" id="country-master-meta"></span>
+    </div>
+    <div class="country-scroll" id="country-controls"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Star classification</div>
+    <div class="row" style="margin-top:0">
+      <input type="checkbox" id="star-master">
+      <span style="font-weight:600">Show by star</span>
+      <span class="meta" id="star-master-meta"></span>
+    </div>
+    <div class="country-scroll" id="star-controls"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Insights</div>
+    <div class="btns" id="insight-buttons"></div>
+  </div>
+</div>
+
+<div class="insight" id="insight-card">
+  <div class="insight-h" id="insight-title"></div>
+  <div class="insight-b" id="insight-body"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script>
+const TIER = {
+  1:{c:"#3fb6e6", g:{0.2:"#0b3a52",0.5:"#1d7fb0",1:"#3fb6e6"}},
+  2:{c:"#f2c14e", g:{0.2:"#4a3a10",0.5:"#b8902a",1:"#f2c14e"}},
+  3:{c:"#f0506e", g:{0.2:"#4a1626",0.5:"#b03050",1:"#f0506e"}},
+};
+const COUNTRY_HUES = ["#5ec5b6","#c792ea","#82aaff","#f78c6c","#c3e88d",
+                      "#ffcb6b","#f07178","#89ddff","#bb80b3","#e0af68"];
+// star classes get a sequential warm ramp (low -> high quality)
+const STAR_HUES = ["#7d8590","#9d7fb0","#5e8fd0","#3fb6a0","#e0af68","#f0506e"];
+
+const map = L.map("map",{zoomControl:true}).setView([21.4225,39.8262],14);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",{
+  maxZoom:20, subdomains:"abcd", attribution:"&copy; OpenStreetMap &copy; CARTO"
+}).addTo(map);
+
+let DATA=null;
+const tierLayers={}, countryLayers={}, starLayers={};
+let ringLayer=null;
+
+fetch("map_data.json").then(r=>r.json()).then(init).catch(err=>{
+  document.getElementById("tier-controls").innerHTML =
+    "<span style='color:var(--t3)'>Couldn't load map_data.json — run 02_analyze.py and serve from the same folder.</span>";
+  console.error(err);
+});
+
+function byTier(pts){const o={1:[],2:[],3:[]};pts.forEach(p=>o[p.tier].push(p));return o;}
+
+function init(data){
+  DATA=data;
+  L.marker([data.haram.lat,data.haram.lng],{
+    icon:L.divIcon({className:"haram-mark",
+      html:"<div style='font-size:20px;color:#9aa7ff'>&#10022;</div>",
+      iconSize:[20,20],iconAnchor:[10,10]})
+  }).addTo(map).bindPopup("<b>Masjid al-Haram</b>");
+
+  ringLayer = L.circle([data.haram.lat,data.haram.lng],{
+    radius:(data.premium_radius_km||1)*1000,
+    color:"#9aa7ff",weight:1,dashArray:"5 5",fill:false,opacity:.55
+  }).addTo(map);
+
+  buildTierLayers(data);
+  buildTierControls(data);
+  buildCountryLayers(data);
+  buildCountryControls(data);
+  buildStarLayers(data);
+  buildStarControls(data);
+  buildInsightButtons();
+
+  const all=data.points.map(p=>[p.lat,p.lng]);
+  if(all.length) map.fitBounds(all,{padding:[60,60]});
+}
+
+function popup(p){
+  return "<b>"+p.hotel+"</b><br>"+p.mission+"<br>"+
+    "Class: "+(p.class||"&mdash;")+"<br>"+
+    "Cost: "+p.cost_pppn.toLocaleString()+" SAR / pilgrim&middot;night<br>"+
+    "Pilgrims: "+p.pilgrims.toLocaleString()+"<br>"+
+    "Distance to Haram: "+p.dist_km+" km";
+}
+
+function buildTierLayers(data){
+  const grp=byTier(data.points);
+  for(const t of [1,2,3]){
+    const pts=grp[t]; if(!pts.length){tierLayers[t]=null;continue;}
+    const costs=pts.map(p=>p.cost_pppn);
+    const mn=Math.min(...costs),sp=(Math.max(...costs)-mn)||1;
+    const heat=L.heatLayer(pts.map(p=>[p.lat,p.lng,0.3+0.7*((p.cost_pppn-mn)/sp)]),
+      {radius:30,blur:24,maxZoom:18,gradient:TIER[t].g});
+    const markers=L.layerGroup();
+    pts.forEach(p=>L.circleMarker([p.lat,p.lng],
+      {radius:4,color:TIER[t].c,weight:1,fillColor:TIER[t].c,fillOpacity:.6})
+      .bindPopup(popup(p)).addTo(markers));
+    tierLayers[t]={heat,markers,pts};
+  }
+}
+function buildTierControls(data){
+  const box=document.getElementById("tier-controls");
+  for(const t of [1,2,3]){
+    const L_=tierLayers[t];const pts=L_?L_.pts:[];
+    const wavg=pts.length?Math.round(pts.reduce((s,p)=>s+p.cost_pppn*p.pilgrims,0)/
+      pts.reduce((s,p)=>s+p.pilgrims,0)):0;
+    const row=document.createElement("label");row.className="row";
+    row.innerHTML="<input type='checkbox' checked>"+
+      "<span class='dot' style='background:"+TIER[t].c+"'></span>"+
+      "<span>"+data.tier_labels[t]+"</span>"+
+      "<span class='meta'>"+pts.length+" &middot; "+wavg.toLocaleString()+"</span>";
+    box.appendChild(row);
+    if(L_){L_.heat.addTo(map);L_.markers.addTo(map);
+      row.querySelector("input").addEventListener("change",e=>{
+        if(e.target.checked){L_.heat.addTo(map);L_.markers.addTo(map);}
+        else{map.removeLayer(L_.heat);map.removeLayer(L_.markers);}
+      });}
+  }
+}
+
+function buildCountryLayers(data){
+  const countries=Object.keys(data.country_stats).sort();
+  countries.forEach((c,i)=>{
+    const hue=COUNTRY_HUES[i%COUNTRY_HUES.length];
+    const grp=L.layerGroup();
+    data.points.filter(p=>p.mission===c).forEach(p=>{
+      L.circleMarker([p.lat,p.lng],
+        {radius:5,color:hue,weight:1.2,fillColor:hue,fillOpacity:.55})
+        .bindPopup(popup(p)).addTo(grp);
+    });
+    countryLayers[c]={grp,hue};
+  });
+}
+function buildCountryControls(data){
+  const box=document.getElementById("country-controls");
+  const countries=Object.keys(data.country_stats).sort();
+  const master=document.getElementById("country-master");
+
+  countries.forEach((c)=>{
+    const st=data.country_stats[c];const hue=countryLayers[c].hue;
+    const row=document.createElement("label");row.className="row";
+    row.innerHTML="<input type='checkbox' data-country=\""+c+"\">"+
+      "<span class='dot' style='background:"+hue+"'></span>"+
+      "<span>"+c+"</span>"+
+      "<span class='meta'>"+st.wavg_dist_km+" km</span>";
+    box.appendChild(row);
+    row.querySelector("input").addEventListener("change",e=>{
+      if(e.target.checked) countryLayers[c].grp.addTo(map);
+      else map.removeLayer(countryLayers[c].grp);
+    });
+  });
+
+  document.getElementById("country-master-meta").textContent="avg dist to Haram";
+  master.addEventListener("change",e=>{
+    box.querySelectorAll("input").forEach(inp=>{
+      inp.checked=e.target.checked;
+      const c=inp.dataset.country;
+      if(e.target.checked) countryLayers[c].grp.addTo(map);
+      else map.removeLayer(countryLayers[c].grp);
+    });
+  });
+}
+
+/* ---- star layers (markers coloured by star class) ---- */
+function sortStars(keys){
+  // order by leading number when present (1 Star, 3 Stars, 5 Stars...), else alpha
+  return keys.slice().sort((a,b)=>{
+    const na=parseInt(a),nb=parseInt(b);
+    if(!isNaN(na)&&!isNaN(nb)) return na-nb;
+    return a.localeCompare(b);
+  });
+}
+function buildStarLayers(data){
+  const stars=sortStars(Object.keys(data.star_stats||{}));
+  stars.forEach((s,i)=>{
+    const hue=STAR_HUES[i%STAR_HUES.length];
+    const grp=L.layerGroup();
+    data.points.filter(p=>(p.class||"").trim()===s).forEach(p=>{
+      L.circleMarker([p.lat,p.lng],
+        {radius:5,color:hue,weight:1.2,fillColor:hue,fillOpacity:.55})
+        .bindPopup(popup(p)).addTo(grp);
+    });
+    starLayers[s]={grp,hue};
+  });
+}
+function buildStarControls(data){
+  const box=document.getElementById("star-controls");
+  const stars=sortStars(Object.keys(data.star_stats||{}));
+  const master=document.getElementById("star-master");
+
+  stars.forEach((s)=>{
+    const st=data.star_stats[s];const hue=starLayers[s].hue;
+    const row=document.createElement("label");row.className="row";
+    row.innerHTML="<input type='checkbox' data-star=\""+s+"\">"+
+      "<span class='dot' style='background:"+hue+"'></span>"+
+      "<span>"+s+"</span>"+
+      "<span class='meta'>"+Math.round(st.avg_cost_pppn).toLocaleString()+" SAR</span>";
+    box.appendChild(row);
+    row.querySelector("input").addEventListener("change",e=>{
+      if(e.target.checked) starLayers[s].grp.addTo(map);
+      else map.removeLayer(starLayers[s].grp);
+    });
+  });
+
+  document.getElementById("star-master-meta").textContent="avg cost / night";
+  master.addEventListener("change",e=>{
+    box.querySelectorAll("input").forEach(inp=>{
+      inp.checked=e.target.checked;
+      const s=inp.dataset.star;
+      if(e.target.checked) starLayers[s].grp.addTo(map);
+      else map.removeLayer(starLayers[s].grp);
+    });
+  });
+}
+
+let activeInsight=null;
+const INSIGHTS=[
+  {id:"ring",k:"Overlay",label:"1km ring",fn:toggleRing},
+  {id:"closest",k:"Ranking",label:"Closest countries",fn:()=>rankCountries("wavg_dist_km",false," km","Pilgrim-weighted mean distance to the Haram. Lower = this country tends to stay closer.")},
+  {id:"priciest",k:"Ranking",label:"Priciest countries",fn:()=>rankCountries("avg_cost_pppn",true," SAR","Pilgrim-weighted mean nightly cost per pilgrim.")},
+  {id:"premium",k:"Share",label:"% in premium",fn:premiumShare},
+  {id:"corr",k:"Hypothesis",label:"Price vs distance",fn:priceDistance},
+];
+function buildInsightButtons(){
+  const box=document.getElementById("insight-buttons");
+  INSIGHTS.forEach(it=>{
+    const b=document.createElement("button");b.className="btn";
+    b.innerHTML="<span class='k'>"+it.k+"</span>"+it.label;
+    b.addEventListener("click",()=>{
+      if(it.id==="ring"){it.fn(b);return;}
+      const wasOn=activeInsight===it.id;
+      document.querySelectorAll("#insight-buttons .btn").forEach(x=>{
+        if(!x.querySelector(".k").textContent.includes("Overlay")) x.classList.remove("on");
+      });
+      hideCard();
+      if(!wasOn){b.classList.add("on");activeInsight=it.id;it.fn();}
+      else activeInsight=null;
+    });
+    box.appendChild(b);
+  });
+}
+function toggleRing(btn){
+  if(map.hasLayer(ringLayer)){map.removeLayer(ringLayer);btn.classList.remove("on");}
+  else{ringLayer.addTo(map);btn.classList.add("on");}
+}
+function showCard(title,html){
+  document.getElementById("insight-title").textContent=title;
+  document.getElementById("insight-body").innerHTML=html;
+  document.getElementById("insight-card").classList.add("show");
+}
+function hideCard(){document.getElementById("insight-card").classList.remove("show");}
+
+function rankCountries(key,desc,unit,note){
+  const cs=DATA.country_stats;
+  const rows=Object.entries(cs).sort((a,b)=>desc?b[1][key]-a[1][key]:a[1][key]-b[1][key]);
+  const max=Math.max(...rows.map(r=>r[1][key]));
+  const html=note+"<br><br>"+rows.map(([c,s])=>{
+    const w=Math.round(100*s[key]/max);
+    return "<div class='rank'><span>"+c+"</span><b>"+s[key].toLocaleString()+unit+"</b></div>"+
+      "<div class='bar' style='width:"+w+"%'></div>";
+  }).join("");
+  showCard(desc?"Priciest first":"Closest first",html);
+}
+function premiumShare(){
+  const cs=DATA.country_stats;
+  const rows=Object.entries(cs).map(([c,s])=>{
+    const tot=s.pilgrims||1;const prem=s.tier_pilgrims["3"]||0;
+    return [c,100*prem/tot];
+  }).sort((a,b)=>b[1]-a[1]);
+  const html="Share of each country's pilgrims staying within 1km of the Haram (Tier 3).<br><br>"+
+    rows.map(([c,pct])=>"<div class='rank'><span>"+c+"</span><b>"+pct.toFixed(1)+"%</b></div>"+
+      "<div class='bar' style='width:"+pct.toFixed(0)+"%'></div>").join("");
+  showCard("Premium-tier share",html);
+}
+function priceDistance(){
+  const p=DATA.points;
+  const n=p.length;const mx=p.reduce((s,q)=>s+q.dist_km,0)/n;
+  const my=p.reduce((s,q)=>s+q.cost_pppn,0)/n;
+  let num=0,dx=0,dy=0;
+  p.forEach(q=>{const a=q.dist_km-mx,b=q.cost_pppn-my;num+=a*b;dx+=a*a;dy+=b*b;});
+  const r=num/Math.sqrt(dx*dy||1);
+  const dir=r<0?"negative":"positive";
+  const verdict=r<-0.3?"supports the hypothesis &mdash; closer hotels do cost more"
+    :r>0.3?"runs against the hypothesis":"is weak &mdash; distance alone doesn't explain price";
+  showCard("Price vs distance",
+    "Pearson correlation between nightly cost and distance to the Haram across "+
+    n+" hotels:<br><br>"+
+    "<div style='font-size:22px;color:#fff;font-variant-numeric:tabular-nums'>r = "+r.toFixed(2)+"</div>"+
+    "<br>A "+dir+" correlation. This "+verdict+".");
+}
+</script>
+</body>
+</html>
